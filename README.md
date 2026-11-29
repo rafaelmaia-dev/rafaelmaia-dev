@@ -57,7 +57,7 @@
    Focus:    APIs · Segurança · Dados
    Files:    #01 Decifra | #02 AgentWire
    Host OS:  Zorin OS · JetBrains Mono
-   Off-duty: The Evil Within · RE4 Remake</code></pre>
+   Off-duty: Resident Evil 4 Remake</code></pre>
     </td>
   </tr>
 </table>
@@ -176,17 +176,6 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔌 API Google</h3>
-      <p>Script em Python que executa requisições HTTP (<code>GET</code>) para exercitar consumo, parsing e tratamento de respostas de APIs externas.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/HTTP%20e%20REST-991B1B?style=flat-square" alt="REST" />
-        <a href="https://github.com/rafaelmaia-dev/api-google">
-          <img src="https://img.shields.io/badge/Ver%20Reposit%C3%B3rio-18181B?style=flat-square&logo=github&logoColor=white" alt="Ver Repositório" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3>🧮 Calculadora CLI + CI/CD</h3>
       <p>Aplicação interativa de terminal em Python com laços <code>while</code> para validação de entrada, controle de fluxo e pipeline de CI/CD.</p>
       <p>
@@ -197,8 +186,6 @@ flowchart LR
         </a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🤖 Chatbot Telegram · Caso Técnico Nola</h3>
       <p>Automação ponta a ponta integrando <strong>N8N</strong>, <strong>Groq API</strong> e <strong>Google Sheets</strong> para atendimento e processamento de mensagens no Telegram.</p>
@@ -208,7 +195,9 @@ flowchart LR
         <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🌐 Operação de TI, Redes &amp; Estudos</h3>
       <p>Vivência prática com <strong>VPNs</strong>, <strong>Wireshark</strong>, <strong>VoIP (Yeastar/Linkus)</strong>, <strong>SharePoint</strong> e <strong>TOTVS RH</strong>, além de projeto acadêmico em <strong>Java</strong> e integração em início (<strong>ClickUp–Obsidian</strong>).</p>
       <p>
