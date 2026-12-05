@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="82" viewBox="0 0 1200 82" role="img" aria-labelledby="title">
+<title id="title">PERFIL PROFISSIONAL</title>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#120608"/><stop offset=".5" stop-color="#09090b"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+  <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H1200" stroke="#fff" stroke-opacity=".025"/></pattern>
+</defs>
+<rect width="1200" height="82" fill="url(#bg)"/>
+<rect width="1200" height="82" fill="url(#scan)"/>
+<path d="M0 1H1200M0 81H1200" stroke="#3f3f46" stroke-opacity=".65"/>
+<path d="M0 1H240" stroke="#dc2626" stroke-width="2"/>
+<rect x="0" y="1" width="86" height="80" fill="#450a0a"/>
+<path d="M86 1L104 41L86 81" fill="#450a0a"/>
+<text x="43" y="49" text-anchor="middle" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="27" font-weight="700">00</text>
+<text x="128" y="28" fill="#dc2626" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="3">IDENTIFICAÇÃO // LEITURA EM 30 SEGUNDOS</text>
+<text x="126" y="59" fill="#e4e4e7" font-family="Arial Narrow, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="3">PERFIL PROFISSIONAL</text>
+<g transform="translate(1110 41)" fill="none" stroke="#7f1d1d"><circle r="13"/><circle r="5" fill="#dc2626" stroke="none"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle><path d="M-22 0H-15M15 0H22M0-22V-15M0 15V22"/></g>
+</svg>
