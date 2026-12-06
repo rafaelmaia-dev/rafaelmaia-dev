@@ -31,7 +31,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h2 align="left"><img src="./assets/sec-dossie.svg" width="100%" alt="DOSSIÊ // STEM-NODE: RAFAEL" /></h2>
+<h2 align="left"><img src="./assets/sec-perfil.svg" width="100%" alt="DOSSIÊ // STEM-NODE: RAFAEL" /></h2>
 
 <table>
   <tr>
@@ -67,7 +67,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h2 align="left"><img src="./assets/sec-arquivo-01.svg" width="100%" alt="ARQUIVO #01 — Decifra" /></h2>
+<h2 align="left"><img src="./assets/sec-decifra.svg" width="100%" alt="ARQUIVO #01 — Decifra" /></h2>
 
 > **Aplicação web projetada para traduzir relatórios de ameaças de arquivos de jogos e programas (inclusive modificados) em linguagem clara e técnica — sem jamais enviar o arquivo do usuário para um servidor.**
 
@@ -80,7 +80,7 @@
 
 **O problema:** relatórios antivírus reúnem nomes crípticos e alertas divergentes que confundem quem baixa mods ou executáveis — e subir o arquivo para terceiros amplia riscos de privacidade. No **Decifra**, o navegador calcula apenas o **SHA-256 localmente** e o back-end consulta uma allowlist de fontes, distinguindo *"sem registro"* de *"seguro"*.
 
-```mermaid
+[ABRE_MERMAID]
 flowchart LR
     subgraph IN["1 · NAVEGADOR (ZERO UPLOAD)"]
         A["Arquivo Local<br/>Cálculo SHA-256"]
@@ -105,7 +105,7 @@ flowchart LR
     style IN fill:#09090B,stroke:#DC2626,color:#FCA5A5
     style CORE fill:#09090B,stroke:#991B1B,color:#FECACA
     style GOV fill:#09090B,stroke:#52525B,color:#D4D4D8
-```
+[FECHA_MERMAID]
 
 | Protocolo de Construção | Como funciona no Decifra |
 |:---|:---|
@@ -115,7 +115,7 @@ flowchart LR
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h2 align="left"><img src="./assets/sec-arquivo-02.svg" width="100%" alt="ARQUIVO #02 — AgentWire" /></h2>
+<h2 align="left"><img src="./assets/sec-agentwire.svg" width="100%" alt="ARQUIVO #02 — AgentWire" /></h2>
 
 > **Pipeline self-hosted que acompanha novidades sobre agentes de código (Anthropic, OpenAI, DeepSeek e afins), deduplica artigos e prepara resumos para entrega no Telegram** — cobrindo mudanças técnicas, financeiras e sociais.
 
@@ -130,7 +130,7 @@ flowchart LR
   </a>
 </p>
 
-```mermaid
+[ABRE_MERMAID]
 flowchart LR
     subgraph IN["1 · FONTES"]
         A["RSS (ativo)<br/>GitHub · HN · HF*"]
@@ -156,7 +156,7 @@ flowchart LR
     style IN fill:#09090B,stroke:#DC2626,color:#FCA5A5
     style PIPE fill:#09090B,stroke:#991B1B,color:#FECACA
     style OUT fill:#09090B,stroke:#52525B,color:#D4D4D8
-```
+[FECHA_MERMAID]
 
 <sub>* Próximas etapas do pipeline · configuração por ambiente (<code>dev</code>, <code>test</code>, <code>qa</code>, <code>prod</code>), migrações Alembic, coletor RSS assíncrono e deduplicação por URL já implementados.</sub>
 
@@ -220,7 +220,7 @@ flowchart LR
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h2 align="left"><img src="./assets/sec-arsenal.svg" width="100%" alt="ARSENAL & CAMADAS DO SISTEMA" /></h2>
+<h2 align="left"><img src="./assets/sec-competencias.svg" width="100%" alt="ARSENAL & CAMADAS DO SISTEMA" /></h2>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,fastapi,django,c,postgres,mysql,docker,linux,ubuntu,bash,git,github,githubactions,vscode&theme=dark&perline=7" alt="Arsenal Tecnológico de Rafael Maia" />
@@ -228,7 +228,7 @@ flowchart LR
 
 <br/>
 
-```mermaid
+[ABRE_MERMAID]
 flowchart TB
     subgraph L1["CAMADA 1 · APLICAÇÃO & APIs"]
         direction LR
@@ -277,7 +277,7 @@ flowchart TB
     style L2 fill:#09090B,stroke:#B91C1C,stroke-width:2px,color:#FECACA
     style L3 fill:#09090B,stroke:#7F1D1D,stroke-width:2px,color:#E4E4E7
     style L4 fill:#09090B,stroke:#52525B,stroke-width:2px,color:#D4D4D8
-```
+[FECHA_MERMAID]
 
 <div align="center">
   <sub><strong>Ambiente diário:</strong> Zorin OS · VS Code · JetBrains Mono · DBeaver · Obsidian · ferramentas de IA com revisão humana</sub>
@@ -285,9 +285,9 @@ flowchart TB
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h2 align="left"><img src="./assets/sec-linha-do-tempo.svg" width="100%" alt="LINHA DO TEMPO & PRÓXIMOS PASSOS" /></h2>
+<h2 align="left"><img src="./assets/sec-trajetoria.svg" width="100%" alt="LINHA DO TEMPO & PRÓXIMOS PASSOS" /></h2>
 
-```mermaid
+[ABRE_MERMAID]
 %%{init: {'gitGraph': {'showBranches': false, 'rotateCommitLabel': true}}}%%
 gitGraph
     commit id: "FALS · Sistemas de Informação"
@@ -302,7 +302,7 @@ gitGraph
     commit id: "FastAPI Assíncrono (nov/2026)"
     commit id: "Decifra · Segurança by Design"
     commit id: "Próximo: vaga júnior" type: HIGHLIGHT
-```
+[FECHA_MERMAID]
 
 - [x] **FastAPI: APIs Modernas e Assíncronas com Python** — concluído em nov/2026
 - [ ] **Decifra** — avançar da especificação e contratos para os primeiros módulos com `zero file upload`
@@ -332,7 +332,7 @@ gitGraph
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<h2 align="left"><img src="./assets/sec-conexao.svg" width="100%" alt="CONEXÃO EXTERNA" /></h2>
+<h2 align="left"><img src="./assets/sec-contato.svg" width="100%" alt="CONEXÃO EXTERNA" /></h2>
 
 > [!TIP]
 > O jeito mais rápido de falar comigo é pelo **LinkedIn** ou por **e-mail**. Se você é recrutador, tech lead ou dev querendo trocar ideia sobre **vagas de back-end, segurança, o Decifra ou o AgentWire**, só chamar lá.
