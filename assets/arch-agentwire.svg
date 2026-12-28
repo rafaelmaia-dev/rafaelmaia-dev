@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="atitle">
+<title id="atitle">Arquitetura do AgentWire — Worker Assíncrono, PostgreSQL e Portal Web</title>
+<rect width="1200" height="236" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+
+<!-- Top caption bar -->
+<line x1="0" y1="38" x2="1200" y2="38" stroke="#21262D" stroke-width="1"/>
+<text x="24" y="23" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">FIG 02 // AGENTWIRE · PIPELINE DETERMINÍSTICO (TELEGRAM BOT + WEB PORTAL)</text>
+<text x="1176" y="23" text-anchor="end" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">FASE 0 CONCLUÍDA · FASE 1 ATIVA</text>
+
+<!-- Step 1: Sources -->
+<g transform="translate(28 62)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="212" height="114" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="16" y="24" fill="#6E7681" font-size="10" letter-spacing="1">01 · FONTES</text>
+  <text x="16" y="48" fill="#F0EFEA" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600">Coding Agents</text>
+  <text x="16" y="70" fill="#8B949E" font-size="11.5">RSS (em andamento)</text>
+  <text x="16" y="90" fill="#8B949E" font-size="11.5">GitHub · HN · HF Polling</text>
+</g>
+
+<!-- Arrow 1 -> 2 -->
+<line x1="240" y1="119" x2="278" y2="119" stroke="#8B949E" stroke-width="1.2"/>
+<polygon points="278,115 284,119 278,123" fill="#8B949E"/>
+
+<!-- Step 2: Worker Process -->
+<g transform="translate(284 62)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="268" height="114" rx="8" fill="#161B22" stroke="#FF4D2A" stroke-width="1.2"/>
+  <text x="16" y="24" fill="#FF4D2A" font-size="10" letter-spacing="1">02 · WORKER ASSÍNCRONO</text>
+  <text x="16" y="48" fill="#F0EFEA" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600">HTTPX → nh3 → Dedup</text>
+  <text x="16" y="70" fill="#8B949E" font-size="11.5">Sanitização XSS em Rust (nh3)</text>
+  <text x="16" y="90" fill="#8B949E" font-size="11.5">Groq apenas p/ briefs estruturados</text>
+</g>
+
+<!-- Arrow 2 -> 3 -->
+<line x1="552" y1="119" x2="590" y2="119" stroke="#8B949E" stroke-width="1.2"/>
+<polygon points="590,115 596,119 590,123" fill="#8B949E"/>
+
+<!-- Step 3: Shared DB -->
+<g transform="translate(596 62)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="224" height="114" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="16" y="24" fill="#6E7681" font-size="10" letter-spacing="1">03 · PERSISTÊNCIA</text>
+  <text x="16" y="48" fill="#F0EFEA" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600">PostgreSQL</text>
+  <text x="16" y="70" fill="#8B949E" font-size="11.5">SQLAlchemy 2.0 Async</text>
+  <text x="16" y="90" fill="#8B949E" font-size="11.5">Alembic · 4 ambientes</text>
+</g>
+
+<!-- Split Arrows 3 -> 4a / 4b -->
+<path d="M 820 119 H 850 V 88 H 874" fill="none" stroke="#8B949E" stroke-width="1.2"/>
+<polygon points="874,84 880,88 874,92" fill="#8B949E"/>
+<path d="M 850 119 V 150 H 874" fill="none" stroke="#8B949E" stroke-width="1.2"/>
+<polygon points="874,146 880,150 874,154" fill="#8B949E"/>
+
+<!-- Step 4a: Telegram -->
+<g transform="translate(880 62)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="292" height="50" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="14" y="21" fill="#3FB950" font-size="9.5" letter-spacing="1">ENTREGA AUTOMÁTICA</text>
+  <text x="14" y="39" fill="#F0EFEA" font-size="12">Telegram Bot · APScheduler</text>
+</g>
+
+<!-- Step 4b: FastAPI + Web Portal -->
+<g transform="translate(880 126)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x="0" y="0" width="292" height="50" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="14" y="21" fill="#FF4D2A" font-size="9.5" letter-spacing="1">HUMAN-IN-THE-LOOP</text>
+  <text x="14" y="39" fill="#F0EFEA" font-size="12">FastAPI (JWT) · Portal · /status</text>
+</g>
+
+<!-- Footer strip -->
+<text x="28" y="206" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Pronto: config.py · database.py · Feed/Article/Delivery · Alembic · article_repository.py · fetcher.py (HTTPX MockTransport) | Em andamento: parser.py (nh3)</text>
+</svg>

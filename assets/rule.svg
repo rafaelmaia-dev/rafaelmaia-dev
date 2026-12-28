@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18" role="img" aria-label="Separador">
+<line x1="0" y1="9" x2="1200" y2="9" stroke="#21262D" stroke-width="1"/>
+<rect x="0" y="8" width="36" height="2" fill="#FF4D2A"/>
+<path d="M1190 5V13M1186 9H1194" stroke="#30363D" stroke-width="1"/>
+</svg>
