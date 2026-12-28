@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="192" viewBox="0 0 1200 192" role="img" aria-labelledby="stitle">
+<title id="stitle">Stack e Ferramentas — Rafael Maia</title>
+<rect width="1200" height="192" rx="12" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+
+<text x="28" y="34" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">&gt; STACK &amp; FERRAMENTAS</text>
+<line x1="24" y1="48" x2="1176" y2="48" stroke="#21262D" stroke-width="1"/>
+
+<g transform="translate(28 78)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+  <!-- Row 1 -->
+  <circle cx="5" cy="-4" r="3.5" fill="#38BDF8"/>
+  <text x="20" y="0" fill="#8B949E" font-weight="700">BACK-END</text>
+  <text x="176" y="0" fill="#E6EDF3">Python 3.12 · Rust · FastAPI · Pydantic v2 · HTTPX · APScheduler · APIs REST Async</text>
+
+  <!-- Row 2 -->
+  <circle cx="5" cy="28" r="3.5" fill="#4ADE80"/>
+  <text x="20" y="32" fill="#8B949E" font-weight="700">DADOS</text>
+  <text x="176" y="32" fill="#E6EDF3">PostgreSQL · Redis / Upstash · SQLAlchemy 2.0 Async · Alembic · asyncpg · MySQL</text>
+
+  <!-- Row 3 -->
+  <circle cx="5" cy="60" r="3.5" fill="#F59E0B"/>
+  <text x="20" y="64" fill="#8B949E" font-weight="700">DEVSECOPS</text>
+  <text x="176" y="64" fill="#E6EDF3">Pytest · Ruff · mypy · SonarQube · Bandit · nh3 · Gitleaks · Trivy · Docker · GitHub Actions</text>
+
+  <!-- Row 4 -->
+  <circle cx="5" cy="92" r="3.5" fill="#A78BFA"/>
+  <text x="20" y="96" fill="#8B949E" font-weight="700">INFRA &amp; REDES</text>
+  <text x="176" y="96" fill="#E6EDF3">Linux (Zorin / Ubuntu) · VPNs · SSRF IP Pinning · Wireshark · TCP/IP · DNS · DHCP · DBeaver</text>
+</g>
+</svg>
